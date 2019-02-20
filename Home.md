@@ -13,7 +13,7 @@
 
   
 
-**ISS PIN **– unique user’s identifier in the system: multifactor biometric registration always performed under single PIN. Result of authentication procedure also returns user’s PIN regardless of type of biometrics involved in authentication.   
+**ISS PIN** – unique user’s identifier in the system: multifactor biometric registration always performed under single PIN. Result of authentication procedure also returns user’s PIN regardless of type of biometrics involved in authentication.   
 
   
 
