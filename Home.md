@@ -17,7 +17,7 @@
 
   
 
-Login name (or username) – non unique user identifier to simplify ISS management and authentication operations. Login name may be entered into the system as a combination of <First> and <Last> name (as it recommended for administrators) 
+**Login name (or username)** – non unique user identifier to simplify ISS management and authentication operations. Login name may be entered into the system as a combination of <First> and <Last> name (as it recommended for administrators) 
 
   
 
